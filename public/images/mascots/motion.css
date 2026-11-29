@@ -1,0 +1,55 @@
+@media (prefers-reduced-motion: no-preference) {
+  .mascot-motion svg .eye,
+  .mascot-motion svg .frame,
+  .mascot-motion svg .arms,
+  .mascot-motion svg .star,
+  .mascot-motion svg .smile {
+    transform-box: fill-box;
+    transform-origin: center;
+  }
+
+  .mascot-motion [data-mascot="resize"] .eye { animation: mascot-blink 3.8s infinite; }
+  .mascot-motion [data-mascot="resize"] .crop {
+    transform-origin: 195px 91px;
+    animation: mascot-crop 3.8s infinite;
+  }
+
+  .mascot-motion [data-mascot="expand"] :is(.frame, .arms) {
+    animation: mascot-stretch 4.2s infinite;
+  }
+
+  .mascot-motion [data-mascot="compress"] .squash {
+    transform-origin: 120px 201px;
+    animation: mascot-squash 4.4s infinite;
+  }
+
+  .mascot-motion [data-mascot="favicon"] .star { animation: mascot-star 4s infinite; }
+  .mascot-motion [data-mascot="favicon"] .smile { animation: mascot-smile 4s infinite; }
+
+  @keyframes mascot-blink {
+    0%, 6%, 15%, 100% { transform: scaleY(1); }
+    10% { transform: scaleY(.12); }
+  }
+  @keyframes mascot-crop {
+    0%, 25%, 100% { transform: rotate(0); }
+    8% { transform: rotate(-9deg); }
+    16% { transform: rotate(5deg); }
+  }
+  @keyframes mascot-stretch {
+    0%, 24%, 100% { transform: scaleX(1); }
+    11% { transform: scaleX(1.11); }
+  }
+  @keyframes mascot-squash {
+    0%, 25%, 100% { transform: scale(1); }
+    11% { transform: scale(1.055, .84); }
+    18% { transform: scale(.99, 1.035); }
+  }
+  @keyframes mascot-star {
+    0%, 25%, 100% { transform: translateY(0) rotate(0); }
+    11% { transform: translateY(-8px) rotate(-8deg); }
+  }
+  @keyframes mascot-smile {
+    0%, 25%, 100% { transform: scale(1); }
+    11% { transform: scale(1.16, 1.3); }
+  }
+}

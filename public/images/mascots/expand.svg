@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" stroke="#49392F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g class="frame" fill="none">
+    <path stroke="#A48B75" stroke-width="3.5" stroke-dasharray="5 6" d="M21 57q-1-12 12-12l174-1q12 0 12 12l-1 136q0 11-13 11l-173-1q-12 0-12-12Z"/>
+    <path stroke="#5B8D90" stroke-width="4.6" d="m33 77-1-19 19 1m-18 0 15 15m158 3 1-19-19 1m18 0-15 15M34 170l-2 18 19-1m-18 0 15-15m158-2 1 18-19-1m18 0-15-15"/>
+  </g>
+  <g class="body">
+    <path fill="#E6AF60" d="M97 67q-9-8-4-17q4-8 13-1q2-17 13-16q10 0 13 16q9-8 15-1q5 6-2 17Z"/>
+    <path fill="#9DAF86" d="M120 59C151 59 178 80 189 111C197 135 198 160 182 179C168 197 144 204 117 203C91 204 68 194 54 178C39 161 40 133 48 111C60 80 87 60 120 59Z"/>
+    <g fill="#718B64" opacity=".5" stroke="none">
+      <ellipse cx="60" cy="110" rx="5" ry="9" transform="rotate(34 60 110)"/>
+      <ellipse cx="58" cy="160" rx="9" ry="12" transform="rotate(-25 58 160)"/>
+      <ellipse cx="74" cy="177" rx="5" ry="7" transform="rotate(-27 74 177)"/>
+      <ellipse cx="179" cy="157" rx="8" ry="12" transform="rotate(28 179 157)"/>
+      <ellipse cx="166" cy="174" rx="4" ry="7" transform="rotate(29 166 174)"/>
+      <ellipse cx="169" cy="96" rx="4" ry="6" transform="rotate(-35 169 96)"/>
+    </g>
+    <path fill="none" d="M107 76q12-8 25-1"/>
+    <path fill="#FCF8EF" stroke="none" d="M94 104c0-15 12-25 26-25s27 10 27 25c0 14-11 24-26 24c-16 1-27-10-27-24Z"/>
+    <g class="eye" fill="#49392F" stroke="none"><circle cx="121" cy="104" r="11"/></g>
+    <path fill="#EBA39A" stroke="none" d="M68 123q9-7 18 1q7 9-2 16q-11 7-18-2q-6-9 2-15Zm86-1q9-7 18 1q7 9-1 16q-10 7-18-1q-7-8 1-16Z"/>
+    <path fill="none" d="M96 140q24 12 48-1"/>
+    <path fill="#FCF8EF" d="M96 141q0 9 4 14q6-3 9-10m35-6q0 10-4 15q-6-3-9-10"/>
+  </g>
+  <g class="arms" fill="none" stroke-width="4.5">
+    <path d="M52 143q-19-7-32-22m0 0-5 3m5-3-5-4m5 4 1-6M186 143q19-7 33-22m0 0 5 3m-5-3 5-4m-5 4-1-6"/>
+  </g>
+  <g class="legs" fill="none" stroke-width="4.5"><path d="M93 192q-8 12-10 27q-5 1-11-2m77-25q7 12 10 27q5 1 11-2"/></g>
+  <path class="marks" fill="none" stroke="#DCA646" stroke-width="4" d="m107 30-5-7m17 5-1-10m14 12 5-8"/>
+</svg>

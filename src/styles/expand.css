@@ -1,0 +1,68 @@
+.option-group[data-name='expand-method'] > div {
+  grid-template-columns: repeat(auto-fit, minmax(92px, 1fr));
+}
+
+/* 舞台裡的結果畫布維持真實像素，頁面只依舞台縮小顯示尺寸。 */
+.expand-stage {
+  display: grid;
+  place-items: center;
+  padding: 12px;
+  background: var(--hover-bg);
+}
+
+.expand-preview {
+  position: relative;
+  outline: 2px solid var(--accent);
+}
+
+.expand-source-bounds {
+  position: absolute;
+  box-sizing: border-box;
+  border: 2px dashed var(--accent);
+  box-shadow: inset 0 0 0 3px var(--checker-light);
+  pointer-events: none;
+}
+
+.expand-canvas {
+  display: block;
+  cursor: grab;
+  touch-action: none;
+}
+
+.expand-canvas:active {
+  cursor: grabbing;
+}
+
+.expand-canvas.is-locked {
+  cursor: not-allowed;
+}
+
+/* 不符合的項目用錯誤色標出，避免和一般選取狀態混在一起。 */
+.editor-pick.is-invalid,
+.editor-pick.is-invalid[aria-current='true'] {
+  border-color: var(--bad);
+  background: var(--error-bg);
+  box-shadow: 0 0 0 1px var(--bad);
+}
+
+.expand-source {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.expand-problem,
+.expand-error {
+  color: var(--bad);
+  font-weight: 700;
+}
+
+.expand-problem {
+  padding: 0 4px 2px;
+  font-size: 12px;
+}
+
+.expand-error {
+  margin: 0;
+}

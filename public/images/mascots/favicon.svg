@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" stroke="#49392F" stroke-width="3" stroke-linecap="round" stroke-linejoin="round">
+  <g class="body">
+    <path fill="#8DA8BE" d="M119 53C147 51 168 61 185 84C203 107 212 143 202 172C193 197 170 207 142 210C114 214 80 209 61 192C44 177 37 156 41 129C44 103 56 81 76 67C88 58 104 54 119 53Z"/>
+    <path fill="none" stroke-width="4.2" d="M127 56q-7-20 6-37q11-13 20-6q8 5 5 12q-2 6-8 5q-4-1-2-5"/>
+    <g fill="#65859D" opacity=".55" stroke="none">
+      <ellipse cx="64" cy="96" rx="5" ry="9" transform="rotate(32 64 96)"/>
+      <ellipse cx="55" cy="116" rx="6" ry="9" transform="rotate(24 55 116)"/>
+      <ellipse cx="52" cy="134" rx="4" ry="5"/>
+      <ellipse cx="190" cy="168" rx="5" ry="8" transform="rotate(25 190 168)"/>
+      <ellipse cx="182" cy="181" rx="4" ry="5" transform="rotate(25 182 181)"/>
+    </g>
+    <path fill="#FCF8EF" stroke="none" d="M94 93c0-14 11-24 26-25c15-1 27 9 28 24c1 14-10 25-25 25c-15 1-29-9-29-24Z"/>
+    <path class="eye" fill="none" stroke-width="5.4" d="M109 99q3-13 13-14q10 0 13 12"/>
+    <path fill="#EBA39A" stroke="none" d="M71 115q9-7 18 0q7 8-1 16q-10 7-18 0q-7-7 1-16Zm88-2q9-8 18-1q8 8 0 16q-10 8-18 0q-6-7 0-15Z"/>
+    <path class="smile" fill="none" d="M111 122q13 10 26-2"/>
+  </g>
+  <g class="legs" fill="none" stroke-width="4.5"><path d="M95 202q-6 12-4 23l-12 2m64-27q4 12 1 24l12 1"/></g>
+  <g class="card">
+    <path fill="#FCF8EF" d="M92 137q12-4 49-6q12-1 15 10l3 38q0 10-11 12l-49 3q-11 1-12-10l-4-31q-2-12 9-16Z"/>
+    <path class="star" fill="#F4C463" stroke="#DCA646" stroke-width="1.4" d="M121 140q3 0 7 13l14 1q5 1 1 5l-10 8l3 13q0 5-5 2l-10-7l-11 8q-5 2-4-3l3-13l-11-8q-3-4 2-5l14-1q4-13 7-13Z"/>
+  </g>
+  <g class="arms" fill="none" stroke-width="4.6"><path d="M67 151q8 17 23 17m0-1 4-2m-4 3 4 3m85-23q-6 16-22 18m0-1-5-2m5 3-4 4"/></g>
+  <g class="marks" fill="none" stroke-width="3.7"><path stroke="#5E9293" d="m56 65-8-4m15-1-6-8m13 3-2-9"/><path stroke="#DCA646" d="M184 43q3 10 10 12q-8 2-10 11q-2-9-10-11q7-2 10-12Zm19 24q2 6 7 8q-6 1-7 7q-2-6-7-7q5-2 7-8Z"/></g>
+</svg>

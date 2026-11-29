@@ -1,0 +1,116 @@
+.image-editor .cropper-view-box {
+  outline: 2px solid #fff;
+}
+
+.image-editor .cropper-point {
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+  background-color: #fff;
+  opacity: 1;
+}
+
+.resize-icon-button.button {
+  width: 42px;
+  padding: 0;
+}
+
+.resize-icon-button svg {
+  width: 20px;
+  height: 20px;
+}
+
+.resize-settings .resize-basic {
+  gap: 20px;
+}
+
+.resize-settings .resize-setting-block {
+  min-width: 0;
+}
+
+.resize-setting-block h3,
+.resize-setting-block p,
+.resize-positioning .group-label {
+  margin: 0;
+}
+
+.resize-setting-block h3 {
+  font-size: 0.95rem;
+}
+
+.resize-settings .option-group legend {
+  color: var(--accent);
+  margin-bottom: 8px;
+}
+
+.resize-settings [data-name='resize-mode'] label > span {
+  align-content: center;
+  gap: 4px;
+  min-height: 66px;
+}
+
+.resize-settings svg {
+  width: 20px;
+  height: 20px;
+}
+
+.resize-settings .resize-size-choice > div {
+  grid-template-columns: minmax(0, 1fr);
+}
+
+.resize-size-choice label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.resize-settings .resize-size-choice input {
+  position: static;
+  width: 18px;
+  height: 18px;
+  opacity: 1;
+  accent-color: var(--accent);
+}
+
+.resize-settings .resize-size-choice label span {
+  min-height: 33px;
+  padding: 0;
+  border: 0;
+  background: none;
+}
+
+.resize-advanced > .resize-setting-block {
+  padding: 10px 0 15px;
+}
+
+.resize-advanced > .resize-setting-block + .resize-setting-block {
+  border-top: 1px solid var(--line);
+}
+
+.resize-positioning {
+  display: grid;
+  grid-template-columns: minmax(105px, 1fr) minmax(0, 1.5fr);
+  gap: 12px;
+}
+
+.resize-positioning .positions button {
+  min-height: 35px;
+  padding: 0;
+}
+
+.resize-positioning .group-label,
+.resize-coordinates > p {
+  margin-bottom: 5px;
+}
+
+.resize-settings .field :is(select, input) {
+  min-width: 0;
+  border-radius: 20px;
+}
+
+.resize-settings .resize-inline-field,
+.resize-coordinates .field {
+  grid-template-columns: auto minmax(0, 1fr);
+  align-items: center;
+  gap: 8px;
+}

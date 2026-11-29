@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .pupil { animation: look-around 4s ease-in-out infinite; }
+      @keyframes look-around {
+        0%, 12%, 80%, 100% { transform: translateX(0); }
+        30%, 47% { transform: translateX(-8px); }
+        64%, 70% { transform: translateX(2px); }
+      }
+    }
+  </style>
+  <path fill="#E6AC70" stroke="#49392F" stroke-width="2.5" d="M8 17C10 9 20 6 32 6C44 5 54 9 57 18C60 27 60 43 55 50C51 56 43 58 32 58C21 59 12 55 8 49C4 41 5 25 8 17Z"/>
+  <path fill="#FCF8EF" d="M20 28C20 21 25 16 33 16C41 16 46 21 46 28C46 35 41 40 33 40C25 40 20 35 20 28Z"/>
+  <circle class="pupil" cx="36" cy="27" r="6.5" fill="#49392F"/>
+  <path fill="#EBA39A" d="M10 39c0-3 2-5 5-5s5 2 5 5-2 5-5 5-5-2-5-5Zm33 0c0-3 2-5 5-5s5 2 5 5-2 5-5 5-5-2-5-5Z"/>
+  <path fill="none" stroke="#49392F" stroke-linecap="round" stroke-width="2.8" d="M27 13q5-3 10-1M26 44q6 7 13 0"/>
+</svg>

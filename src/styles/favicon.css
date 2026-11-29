@@ -1,0 +1,10 @@
+/* 七個尺寸按鈕沿用單選樣式，只放寬欄數。 */
+.option-group[data-name='favicon-size'] > div {
+  grid-template-columns: repeat(auto-fit, minmax(64px, 1fr));
+}
+
+.favicon-error {
+  margin: 0;
+  color: var(--bad);
+  font-weight: 700;
+}
