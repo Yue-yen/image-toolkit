@@ -29,6 +29,11 @@ jobs:
       - run: npm ci
       - uses: actions/configure-pages@45bfe0192ca1faeb007ade9deae92b16b8254a0d # v6
       - run: npm run build -- --base=/image-toolkit/
+      - name: Verify built entry points
+        run: |
+          for page in index.html resize/index.html expand/index.html compress/index.html favicon/index.html; do
+            grep -q 'src="/image-toolkit/assets/' "dist/$page" || exit 1
+          done
       - uses: actions/upload-pages-artifact@fc324d3547104276b827a68afc52ff2a11cc49c9 # v5
         with:
           path: dist
