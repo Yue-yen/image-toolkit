@@ -30,7 +30,7 @@ function renderHeader(route) {
   mark.alt = '';
   const wordmark = document.createElement('span');
   wordmark.className = 'brand-wordmark';
-  wordmark.textContent = 'Image Toolkit';
+  wordmark.textContent = 'PicMogu';
   brand.append(mark, wordmark);
   const nav = document.createElement('nav');
   nav.setAttribute('aria-label', '工具');

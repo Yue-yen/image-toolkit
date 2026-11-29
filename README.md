@@ -1,4 +1,6 @@
-# Image Toolkit
+# PicMogu
+
+**你的圖片處理小幫手。** Your little image toolkit.
 
 繁體中文的圖片處理工具，所有圖片都在瀏覽器本機處理，無需登入或將檔案傳到伺服器。
 
@@ -38,6 +40,6 @@ npm test
 
 ## GitHub Pages
 
-在 repo 的 **Settings → Pages → Source** 選 **GitHub Actions**。推送到 `master` 後，工作流程會建置並發布到 [Image Toolkit](https://yue-yen.github.io/image-toolkit/)。
+在 repo 的 **Settings → Pages → Source** 選 **GitHub Actions**。推送到 `master` 後，工作流程會建置並發布到 [PicMogu](https://yue-yen.github.io/image-toolkit/)。
 
 © 2026 yen-wen

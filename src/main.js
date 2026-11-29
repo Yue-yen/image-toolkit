@@ -30,7 +30,10 @@ async function render() {
   const base = import.meta.env.BASE_URL.replace(/\/$/, '');
   const pathname = location.pathname;
   const route = routeFromPath(pathname === base || pathname.startsWith(base + '/') ? pathname.slice(base.length) || '/' : pathname);
-  document.title = route.id === 'lab' ? '壓縮技術驗證' : route.title || 'Image Toolkit';
+  const pageTitle = route.id === 'favicon' ? 'Favicon 產生器'
+    : route.id === 'lab' ? '壓縮技術驗證'
+      : route.title;
+  document.title = `${pageTitle} | PicMogu`;
   app.replaceChildren();
   if (route.id === 'lab') {
     const { mountCompressionLab } = await import('./pages/compression-lab.js');
