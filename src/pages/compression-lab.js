@@ -671,9 +671,9 @@ function template() {
             <span><strong>拖曳、貼上或選擇圖片</strong>JPG、PNG、WebP 都可以</span>
           </label>
           <div class="fixture-row" data-fixtures>
-            <button type="button" class="button secondary" data-fixture="/fixtures/logo.png" data-name="logo.png">透明 Logo</button>
-            <button type="button" class="button secondary" data-fixture="/fixtures/ui.png" data-name="ui.png">UI 文字</button>
-            <button type="button" class="button secondary" data-fixture="/fixtures/gradient.png" data-name="gradient.png">漸層</button>
+            <button type="button" class="button secondary" data-fixture="${import.meta.env.BASE_URL}fixtures/logo.png" data-name="logo.png">透明 Logo</button>
+            <button type="button" class="button secondary" data-fixture="${import.meta.env.BASE_URL}fixtures/ui.png" data-name="ui.png">UI 文字</button>
+            <button type="button" class="button secondary" data-fixture="${import.meta.env.BASE_URL}fixtures/gradient.png" data-name="gradient.png">漸層</button>
           </div>
           <p class="file-meta" data-original-meta>尚未選擇圖片。</p>
         </section>

@@ -22,10 +22,10 @@ function renderHeader(route) {
   header.className = 'site-header';
   const brand = document.createElement('a');
   brand.className = 'brand';
-  brand.href = '/';
+  brand.href = import.meta.env.BASE_URL;
   brand.dataset.nav = '';
   const mark = document.createElement('img');
-  mark.src = '/images/brand/logo.svg';
+  mark.src = `${import.meta.env.BASE_URL}images/brand/logo.svg`;
   mark.width = mark.height = 32;
   mark.alt = '';
   const wordmark = document.createElement('span');
@@ -37,7 +37,7 @@ function renderHeader(route) {
   nav.className = 'nav';
   for (const tool of toolList) {
     const link = document.createElement('a');
-    link.href = tool.path;
+    link.href = `${import.meta.env.BASE_URL}${tool.path.slice(1)}`;
     link.dataset.nav = '';
     link.textContent = tool.title;
     if (route.id === tool.id) link.setAttribute('aria-current', 'page');

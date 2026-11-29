@@ -47,7 +47,7 @@ export function imageDrop(tool) {
 
 async function loadMascot(tool, target) {
   if (!artwork.has(tool)) {
-    artwork.set(tool, fetch(`/images/mascots/${tool}.svg`).then(async (response) => {
+    artwork.set(tool, fetch(`${import.meta.env.BASE_URL}images/mascots/${tool}.svg`).then(async (response) => {
       if (!response.ok) throw new Error('無法載入吉祥物');
       const svg = new DOMParser().parseFromString(await response.text(), 'image/svg+xml').documentElement;
       if (svg.localName !== 'svg') throw new Error('吉祥物格式錯誤');

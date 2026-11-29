@@ -27,7 +27,9 @@ async function render() {
   const token = ++renderToken;
   cleanup();
   cleanup = () => {};
-  const route = routeFromPath(location.pathname);
+  const base = import.meta.env.BASE_URL.replace(/\/$/, '');
+  const pathname = location.pathname;
+  const route = routeFromPath(pathname === base || pathname.startsWith(base + '/') ? pathname.slice(base.length) || '/' : pathname);
   document.title = route.id === 'lab' ? '壓縮技術驗證' : route.title || 'Image Toolkit';
   app.replaceChildren();
   if (route.id === 'lab') {

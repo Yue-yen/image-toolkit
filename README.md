@@ -36,4 +36,8 @@ npm test
 
 測試涵蓋四個工具的實際匯出，包含尺寸、透明度與批次 ZIP。詳見[驗收說明](docs/phase-6.md)。
 
+## GitHub Pages
+
+在 repo 的 **Settings → Pages → Source** 選 **GitHub Actions**。推送到 `master` 後，工作流程會建置並發布到 [Image Toolkit](https://yue-yen.github.io/image-toolkit/)。
+
 © 2026 yen-wen
